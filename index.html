@@ -6,7 +6,7 @@
 
 <title>Rima Tazqia Siril Hasanah | Portofolio Akademik</title>
 
-<link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Lobster&family=Lora:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
 
 <style>
 
@@ -17,6 +17,7 @@
     --denim: #4C586F;
     --gunmetal: #3E3E3B;
     --white: #FFFFFF;
+    --font-text: 'adriane-text', 'Lora', Georgia, serif;
 }
 
 * {
@@ -33,13 +34,14 @@ html {
 body {
     background: var(--wash);
     color: var(--gunmetal);
-    font-family: 'Lora', Georgia, serif;
-    line-height: 1.7;
+    font-family: var(--font-text);
+    font-style: italic;
+    line-height: 1.8;
 }
 
 a {
-    text-decoration: none;
     color: inherit;
+    text-decoration: none;
 }
 
 button, input, select {
@@ -84,17 +86,19 @@ header {
     display: grid;
     place-items: center;
     font-family: 'UnifrakturCook', serif;
+    font-style: normal;
     font-size: 32px;
 }
 
 .brand-text strong {
     display: block;
-    font-size: 20px;
+    font-size: 21px;
+    font-weight: 700;
     line-height: 1.4;
 }
 
 .brand-text small {
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 400;
 }
 
@@ -105,7 +109,7 @@ nav {
 }
 
 nav a {
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 600;
 }
 
@@ -124,7 +128,7 @@ nav a:hover {
     cursor: pointer;
 }
 
-/* BERANDA */
+/* HALAMAN BERANDA */
 
 .hero {
     padding: 70px 5%;
@@ -170,7 +174,6 @@ nav a:hover {
 }
 
 .university span {
-    font-family: 'Lora', serif;
     font-size: 12px;
     line-height: 1.5;
     font-weight: 600;
@@ -178,6 +181,7 @@ nav a:hover {
 
 h1 {
     font-family: 'UnifrakturCook', serif;
+    font-style: normal;
     font-size: clamp(39px, 5.7vw, 76px);
     color: var(--gunmetal);
     line-height: 1.13;
@@ -185,24 +189,28 @@ h1 {
 }
 
 .identity {
-    font-family: 'Lora', Georgia, serif;
-    font-size: 17px;
-    font-weight: 500;
+    font-family: var(--font-text);
+    font-style: italic;
+    font-size: 19px;
+    font-weight: 600;
     color: var(--denim);
     line-height: 1.6;
     margin-bottom: 5px;
 }
 
 .nim {
-    font-family: 'Lora', Georgia, serif;
-    font-size: 15px;
+    font-family: var(--font-text);
+    font-style: italic;
+    font-size: 17px;
+    font-weight: 500;
     margin-bottom: 24px;
 }
 
 .description {
-    font-family: 'Lobster', cursive;
-    font-size: 20px;
-    line-height: 1.8;
+    font-family: var(--font-text);
+    font-style: italic;
+    font-size: 18px;
+    line-height: 1.9;
     font-weight: 400;
 }
 
@@ -218,8 +226,9 @@ h1 {
     justify-content: center;
     align-items: center;
     padding: 12px 20px;
-    font-family: 'Lora', serif;
-    font-size: 13px;
+    font-family: var(--font-text);
+    font-style: italic;
+    font-size: 15px;
     font-weight: 600;
     border: 1.5px solid var(--denim);
     cursor: pointer;
@@ -263,8 +272,8 @@ h1 {
 }
 
 .physics-label {
-    font-family: 'DM Mono', monospace;
-    font-size: 12px;
+    font-size: 13px;
+    font-weight: 600;
     letter-spacing: 1px;
     z-index: 1;
 }
@@ -275,12 +284,14 @@ h1 {
 
 .physics-card h2 {
     font-family: 'UnifrakturCook', serif;
+    font-style: normal;
     font-size: 64px;
     line-height: 1.2;
 }
 
 .physics-card p {
-    font-family: 'Lobster', cursive;
+    font-family: var(--font-text);
+    font-style: italic;
     font-size: 17px;
 }
 
@@ -347,21 +358,29 @@ h1 {
 }
 
 .section-label {
-    font-family: 'DM Mono', monospace;
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 1.5px;
+    font-family: var(--font-text);
+    font-style: italic;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
     color: var(--denim);
     margin-bottom: 10px;
 }
 
 .section-title {
-    font-family: 'Lora', Georgia, serif;
+    font-family: var(--font-text);
+    font-style: italic;
     color: var(--gunmetal);
-    font-size: clamp(30px, 4.5vw, 46px);
+    font-size: clamp(33px, 4.5vw, 48px);
     font-weight: 700;
     line-height: 1.3;
     margin-bottom: 20px;
+}
+
+.section-divider {
+    border: none;
+    border-top: 1px solid var(--french);
+    margin: 20px 0 28px;
 }
 
 /* TENTANG SAYA */
@@ -371,12 +390,6 @@ h1 {
     border: 2px solid var(--denim);
     box-shadow: 8px 8px 0 var(--denim);
     padding: 32px;
-}
-
-.section-divider {
-    border: none;
-    border-top: 1px solid var(--french);
-    margin: 20px 0 28px;
 }
 
 .about-content {
@@ -414,6 +427,10 @@ h1 {
     padding: 15px;
 }
 
+.about-content .description + .description {
+    margin-top: 17px;
+}
+
 .profile-data {
     margin-top: 22px;
     padding-top: 18px;
@@ -422,11 +439,12 @@ h1 {
 
 .profile-data div {
     display: grid;
-    grid-template-columns: 115px 1fr;
+    grid-template-columns: 120px 1fr;
     gap: 12px;
-    padding: 8px 0;
-    font-family: 'Lora', Georgia, serif;
-    font-size: 14px;
+    padding: 9px 0;
+    font-family: var(--font-text);
+    font-style: italic;
+    font-size: 15px;
     border-bottom: 1px solid var(--wash);
 }
 
@@ -458,7 +476,7 @@ h1 {
     margin-top: 22px;
 }
 
-/* KOTAK FILTER */
+/* FILTER KATEGORI */
 
 .filters {
     display: grid;
@@ -472,8 +490,9 @@ h1 {
     background: white;
     color: var(--gunmetal);
     border: 1.5px solid var(--denim);
-    font-family: 'Lora', serif;
-    font-size: 13px;
+    font-family: var(--font-text);
+    font-style: italic;
+    font-size: 14px;
     font-weight: 600;
     padding: 10px 13px;
     cursor: pointer;
@@ -497,7 +516,7 @@ h1 {
     border: 1.5px solid var(--denim);
     background: white;
     color: var(--gunmetal);
-    font-size: 14px;
+    font-size: 15px;
     outline: none;
 }
 
@@ -511,7 +530,7 @@ h1 {
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    font-size: 12px;
+    font-size: 13px;
 }
 
 .result-bar select {
@@ -520,10 +539,10 @@ h1 {
     background: white;
     color: var(--gunmetal);
     padding: 9px;
-    font-size: 12px;
+    font-size: 13px;
 }
 
-/* KOTAK SETIAP TUGAS */
+/* KARTU SETIAP TUGAS */
 
 .task-grid {
     display: grid;
@@ -572,43 +591,49 @@ h1 {
     background: var(--wash);
     color: var(--denim);
     border: 1px solid var(--french);
-    font-family: 'Lora', serif;
-    font-size: 11px;
+    font-family: var(--font-text);
+    font-style: italic;
+    font-size: 12px;
     font-weight: 600;
 }
 
 .course {
-    font-family: 'Lora', serif;
+    font-family: var(--font-text);
+    font-style: italic;
     color: var(--denim);
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 600;
     margin-bottom: 9px;
 }
 
 .task-number {
-    font-family: 'DM Mono', monospace;
-    font-size: 11px;
+    font-family: var(--font-text);
+    font-style: italic;
+    font-size: 13px;
     margin-bottom: 8px;
 }
 
 .task-card h3 {
-    font-family: 'Lora', serif;
-    font-size: 23px;
+    font-family: var(--font-text);
+    font-style: italic;
+    font-size: 24px;
     font-weight: 700;
     line-height: 1.4;
     margin-bottom: 15px;
 }
 
 .task-description {
-    font-family: 'Lobster', cursive;
-    font-size: 18px;
-    line-height: 1.75;
+    font-family: var(--font-text);
+    font-style: italic;
+    font-size: 16px;
+    line-height: 1.9;
     margin-bottom: 20px;
 }
 
 .date {
-    font-family: 'Lora', serif;
-    font-size: 11px;
+    font-family: var(--font-text);
+    font-style: italic;
+    font-size: 12px;
     color: var(--denim);
     margin-bottom: 15px;
 }
@@ -625,15 +650,15 @@ h1 {
 }
 
 .file-type {
-    font-family: 'DM Mono', monospace;
-    font-size: 11px;
+    font-family: var(--font-text);
+    font-size: 12px;
 }
 
 .file-link {
     background: var(--denim);
     color: white;
     padding: 10px 13px;
-    font-size: 12px;
+    font-size: 13px;
     border: 1px solid var(--denim);
 }
 
@@ -642,7 +667,7 @@ h1 {
     color: var(--gunmetal);
     border: 1px solid var(--cashmere);
     padding: 9px 12px;
-    font-size: 11px;
+    font-size: 12px;
 }
 
 .empty {
@@ -672,17 +697,19 @@ footer {
 
 .footer-name {
     font-family: 'UnifrakturCook', serif;
+    font-style: normal;
     font-size: 29px;
     margin-bottom: 12px;
 }
 
 footer p {
-    font-family: 'Lora', Georgia, serif;
-    font-size: 12px;
+    font-family: var(--font-text);
+    font-style: italic;
+    font-size: 13px;
     line-height: 2;
 }
 
-/* RESPONSIF DI HP */
+/* RESPONSIF UNTUK HP */
 
 @media (max-width: 750px) {
 
@@ -762,11 +789,11 @@ footer p {
     .profile-data div {
         grid-template-columns: 95px 1fr;
         gap: 10px;
-        font-size: 12px;
+        font-size: 13px;
     }
 
     .description {
-        font-size: 19px;
+        font-size: 17px;
     }
 
     .tasks-heading {
@@ -796,6 +823,57 @@ footer p {
 }
 
 </style>
+
+<script>
+
+// CADANGAN FOTO PROFIL
+
+function loadPhotoFallback(img) {
+
+    if (!img.dataset.retried) {
+
+        img.dataset.retried = "true";
+        img.src = "profil.jpg";
+
+    } else {
+
+        img.hidden = true;
+        img.nextElementSibling.hidden = false;
+
+    }
+
+}
+
+// CADANGAN LOGO UPI
+
+function loadLogoFallback(img) {
+
+    const step = Number(img.dataset.step || 0);
+
+    if (step === 0) {
+
+        img.dataset.step = "1";
+
+        img.src =
+            "https://berita.upi.edu/wp-content/themes/beritaupi/assets/images/UPI-Logo-white.png";
+
+    } else if (step === 1) {
+
+        img.dataset.step = "2";
+
+        img.src =
+            "https://www.upi.edu/assets/images/UPI-Logo-white.png";
+
+    } else {
+
+        img.hidden = true;
+
+    }
+
+}
+
+</script>
+
 </head>
 
 <body>
@@ -808,13 +886,14 @@ footer p {
 
         <a class="brand" href="#beranda">
 
-            <div class="monogram">
-                R.
-            </div>
+            <div class="monogram">R.</div>
 
             <div class="brand-text">
+
                 <strong>Rima</strong>
+
                 <small>Portofolio Akademik</small>
+
             </div>
 
         </a>
@@ -869,7 +948,7 @@ footer p {
                     onerror="loadLogoFallback(this)">
 
                 <span>
-                    UNIVERSITAS PENDIDIKAN INDONESIA
+                    Universitas Pendidikan Indonesia
                 </span>
 
             </div>
@@ -888,10 +967,18 @@ footer p {
             </p>
 
             <p class="description">
-                Portofolio akademik yang berisi tugas
-                perkuliahan, catatan pembelajaran,
-                laporan kegiatan, dan proyek yang
-                saya kerjakan selama kuliah.
+
+                Portofolio akademik ini berisi kumpulan
+                tugas, catatan pembelajaran, laporan,
+                dan proyek yang saya kerjakan selama
+                menempuh perkuliahan di Program Studi
+                Fisika Universitas Pendidikan Indonesia.
+                Melalui website ini, saya mendokumentasikan
+                materi yang telah dipelajari serta hasil
+                penerapannya dalam berbagai tugas
+                perkuliahan, khususnya pada mata kuliah
+                Algoritma dan Pemrograman.
+
             </p>
 
             <div class="hero-buttons">
@@ -914,7 +1001,7 @@ footer p {
         <div class="physics-card">
 
             <div class="physics-label">
-                PORTOFOLIO MAHASISWA
+                Portofolio Mahasiswa
             </div>
 
             <div class="atom" aria-hidden="true">
@@ -947,7 +1034,7 @@ footer p {
     <div class="about-card">
 
         <div class="section-label">
-            PROFIL AKADEMIK
+            Profil Akademik
         </div>
 
         <h2 class="section-title">
@@ -974,42 +1061,87 @@ footer p {
             <div>
 
                 <p class="description">
-                    Saya merupakan mahasiswa Program
-                    Studi Fisika Universitas Pendidikan
-                    Indonesia. Salah satu hal yang saya
-                    pelajari selama perkuliahan adalah
-                    penggunaan algoritma dan pemrograman
-                    Python dalam menyelesaikan persoalan
-                    fisika serta pengolahan data.
+
+                    Saya Rima Tazqia Siril Hasanah,
+                    mahasiswa Program Studi Fisika
+                    Universitas Pendidikan Indonesia,
+                    kelas FIS-1B. Selama perkuliahan,
+                    saya mempelajari berbagai konsep
+                    dasar fisika, baik secara teori
+                    maupun melalui penerapannya dalam
+                    penyelesaian suatu persoalan.
+
+                </p>
+
+                <p class="description">
+
+                    Selain mempelajari fisika, saya juga
+                    mempelajari algoritma dan pemrograman
+                    menggunakan Python. Melalui mata kuliah
+                    tersebut, saya mulai memahami cara
+                    menyusun langkah penyelesaian masalah,
+                    membuat flowchart, menggunakan struktur
+                    dasar pemrograman, serta mengolah dan
+                    menganalisis data. Materi ini membantu
+                    saya memahami bagaimana pemrograman
+                    dapat digunakan dalam pembelajaran
+                    fisika, terutama untuk melakukan
+                    perhitungan dan menyajikan data.
+
+                </p>
+
+                <p class="description">
+
+                    Website ini saya gunakan sebagai tempat
+                    untuk menyimpan hasil tugas dan catatan
+                    selama perkuliahan agar lebih terorganisir
+                    serta mudah diakses kembali ketika
+                    diperlukan.
+
                 </p>
 
                 <div class="profile-data">
 
                     <div>
+
                         <strong>Nama</strong>
+
                         <span>Rima Tazqia Siril Hasanah</span>
+
                     </div>
 
                     <div>
+
                         <strong>NIM</strong>
+
                         <span>2603202</span>
+
                     </div>
 
                     <div>
+
                         <strong>Program Studi</strong>
+
                         <span>Fisika</span>
+
                     </div>
 
                     <div>
+
                         <strong>Kelas</strong>
+
                         <span>FIS-1B</span>
+
                     </div>
 
                     <div>
+
                         <strong>Universitas</strong>
+
                         <span>
                             Universitas Pendidikan Indonesia
                         </span>
+
                     </div>
 
                 </div>
@@ -1031,7 +1163,7 @@ footer p {
     <div class="tasks-heading">
 
         <div class="section-label">
-            KARYA & PEMBELAJARAN
+            Karya dan Pembelajaran
         </div>
 
         <h2 class="section-title">
@@ -1041,8 +1173,16 @@ footer p {
         <hr class="section-divider">
 
         <p class="description">
-            Dokumentasi tugas, catatan pembelajaran,
-            laporan, dan proyek perkuliahan.
+
+            Bagian ini memuat hasil tugas, catatan
+            pembelajaran, laporan kegiatan, dan proyek
+            yang telah saya kerjakan selama perkuliahan.
+            Setiap tugas disusun berdasarkan jenis,
+            pertemuan, dan mata kuliah agar lebih mudah
+            ditemukan. Dokumen yang tersedia dapat dibuka
+            atau diunduh untuk melihat kembali materi
+            serta hasil pengerjaan tugas.
+
         </p>
 
         <a
@@ -1055,7 +1195,7 @@ footer p {
 
     </div>
 
-    <!-- FILTER KATEGORI -->
+    <!-- FILTER -->
 
     <div class="filters">
 
@@ -1139,117 +1279,119 @@ footer p {
     </div>
 
     <p>NIM 2603202 · FIS-1B</p>
+
     <p>Program Studi Fisika</p>
+
     <p>Universitas Pendidikan Indonesia</p>
+
     <p>© 2026 Rima Tazqia Siril Hasanah</p>
 
 </footer>
 
 <script>
 
-// CADANGAN FOTO PROFIL
-
-function loadPhotoFallback(img) {
-
-    if (!img.dataset.retried) {
-
-        img.dataset.retried = "true";
-        img.src = "profil.jpg";
-
-    } else {
-
-        img.hidden = true;
-        img.nextElementSibling.hidden = false;
-
-    }
-
-}
-
-// CADANGAN LOGO UPI
-
-function loadLogoFallback(img) {
-
-    const step = Number(img.dataset.step || 0);
-
-    if (step === 0) {
-
-        img.dataset.step = "1";
-
-        img.src =
-            "https://berita.upi.edu/wp-content/themes/beritaupi/assets/images/UPI-Logo-white.png";
-
-    } else if (step === 1) {
-
-        img.dataset.step = "2";
-
-        img.src =
-            "https://www.upi.edu/assets/images/UPI-Logo-white.png";
-
-    } else {
-
-        img.hidden = true;
-
-    }
-
-}
-
-// DATA TUGAS
+// DATA DAN DESKRIPSI TUGAS
 
 const tasks = [
 
     {
+
         number: "Tugas 1 · Pertemuan 3",
+
         date: "Kam, 10 Sep 2026 · 14:55 WIB",
-        title: "Flowchart GLBB",
+
+        title: "Flowchart Gerak Lurus Berubah Beraturan (GLBB)",
+
         category: "Tugas",
+
         course: "Algoritma dan Pemrograman",
-        description: "Pembuatan flowchart untuk menghitung kecepatan akhir benda pada gerak lurus berubah beraturan (GLBB).",
+
+        description: "Pada tugas pertemuan ketiga, saya mempelajari cara menyusun algoritma dalam bentuk flowchart untuk menyelesaikan persoalan fisika, yaitu menentukan kecepatan akhir benda pada gerak lurus berubah beraturan (GLBB). Flowchart menggambarkan urutan proses mulai dari memasukkan nilai kecepatan awal, percepatan, dan waktu, melakukan perhitungan berdasarkan persamaan GLBB, hingga menampilkan hasil kecepatan akhir. Melalui tugas ini, saya belajar menyusun langkah penyelesaian masalah secara sistematis sebelum menerapkannya ke dalam bahasa pemrograman.",
+
         file: "flowchart.pdf",
+
         format: "PDF"
+
     },
 
     {
+
         number: "Tugas 2 · Pertemuan 5",
+
         date: "Kam, 24 Sep 2026 · 14:24 WIB",
-        title: "Runtunan (Sequence)",
+
+        title: "Runtunan (Sequence) dalam Python",
+
         category: "Catatan Pembelajaran",
+
         course: "Algoritma dan Pemrograman",
-        description: "Catatan mengenai runtunan dalam Python, penggunaan variabel, tipe data, dan urutan instruksi dalam program.",
+
+        description: "Pada pertemuan kelima, saya mempelajari struktur runtunan atau sequence dalam bahasa pemrograman Python. Struktur ini merupakan dasar algoritma yang menjalankan instruksi secara berurutan dari awal hingga akhir. Materi pembelajaran mencakup penggunaan variabel, tipe data, operasi dasar, serta perintah input dan output. Saya juga mempelajari pentingnya urutan penulisan instruksi karena kesalahan dalam menyusun perintah dapat memengaruhi hasil program atau menyebabkan error. Catatan ini digunakan untuk memahami dasar penyusunan program sebelum mempelajari struktur algoritma yang lebih kompleks.",
+
         file: "runtunan.docx",
+
         format: "DOCX"
+
     },
 
     {
+
         number: "Tugas 3 · Pertemuan 6",
+
         date: "Kam, 1 Okt 2026 · 13:30 WIB",
-        title: "Pengulangan (Looping)",
+
+        title: "Pengulangan (Looping) dalam Python",
+
         category: "Catatan Pembelajaran",
+
         course: "Algoritma dan Pemrograman",
-        description: "Pembelajaran mengenai penggunaan for, range, nested loop, dan pengolahan data dalam list menggunakan Python.",
+
+        description: "Pada pertemuan keenam, saya mempelajari konsep pengulangan atau looping dalam bahasa pemrograman Python. Pengulangan digunakan untuk menjalankan suatu instruksi secara berulang tanpa harus menuliskan perintah yang sama berkali-kali. Materi yang dipelajari meliputi penggunaan for, fungsi range, pengulangan bertingkat atau nested loop, serta penggunaan perulangan untuk mengolah data dalam list. Melalui materi ini, saya memahami bagaimana struktur pengulangan dapat mempermudah penyelesaian perhitungan dan pengolahan sejumlah data secara lebih efisien.",
+
         file: "looping.docx",
+
         format: "DOCX"
+
     },
 
     {
+
         number: "Tugas 4 · Pertemuan 9",
+
         date: "Kam, 22 Okt 2026 · 13:36 WIB",
+
         title: "Laporan Kunjungan Pameran Teknologi UPI",
+
         category: "Laporan",
+
         course: "Algoritma dan Pemrograman",
-        description: "Laporan hasil kunjungan ke Sustainable Development Expo and Seminar UPI 2026 serta kaitan inovasi teknologi dengan algoritma dan pemrograman.",
+
+        description: "Laporan ini merupakan hasil kunjungan pada kegiatan Sustainable Development Expo and Seminar UPI 2026. Pembahasan dalam laporan berfokus pada hasil pengamatan terhadap inovasi teknologi yang dipamerkan serta hubungannya dengan materi Algoritma dan Pemrograman. Melalui kegiatan tersebut, saya mempelajari bahwa konsep algoritma tidak hanya digunakan dalam penyusunan program di komputer, tetapi juga memiliki peran dalam pengembangan teknologi untuk menyelesaikan berbagai persoalan. Laporan ini menjadi bagian dari refleksi pembelajaran mengenai penerapan ilmu komputasi dan teknologi dalam kehidupan sehari-hari.",
+
         file: "laporan-pameran.pdf",
+
         format: "PDF"
+
     },
 
     {
+
         number: "Tugas Proyek Akhir AlPro",
+
         date: "",
+
         title: "Earthquake Data Analyzer",
+
         category: "Proyek",
+
         course: "Algoritma dan Pemrograman",
-        description: "Proyek kelompok untuk menganalisis data gempa bumi di wilayah Bandung Raya berdasarkan data BMKG. Analisis dilakukan melalui statistik, visualisasi, peta persebaran gempa, dan klasifikasi menggunakan algoritma Decision Tree.",
+
+        description: "Earthquake Data Analyzer merupakan proyek akhir mata kuliah Algoritma dan Pemrograman yang saya kerjakan bersama kelompok. Proyek ini dikembangkan untuk mengolah dan menganalisis data gempa bumi di wilayah Bandung Raya berdasarkan data dari BMKG. Aplikasi ini menyajikan informasi mengenai karakteristik gempa melalui analisis statistik, visualisasi grafik, serta peta persebaran kejadian gempa. Selain itu, proyek ini menerapkan algoritma Decision Tree Classifier sebagai salah satu metode pembelajaran mesin untuk melakukan klasifikasi data gempa. Melalui pengerjaan proyek ini, saya mempelajari penerapan Python, pengolahan data, visualisasi, dan algoritma pembelajaran mesin dalam bidang fisika, khususnya yang berkaitan dengan kebumian.",
+
         link: "https://rimatazqiasirilhasanah-lgtm.github.io/earthquake-data-analyzer/",
+
         format: "Website"
+
     }
 
 ];
@@ -1260,7 +1402,8 @@ const availableFiles = new Set();
 
 let checkingFiles = true;
 
-const taskGrid = document.getElementById("taskGrid");
+const taskGrid =
+    document.getElementById("taskGrid");
 
 const searchInput =
     document.getElementById("searchInput");
@@ -1313,12 +1456,18 @@ function renderTasks() {
     if (filtered.length === 0) {
 
         taskGrid.innerHTML = `
+
             <div class="empty">
-                Tidak ada tugas yang sesuai.
+
+                Tidak ada tugas yang sesuai
+                dengan pencarian.
+
             </div>
+
         `;
 
         return;
+
     }
 
     taskGrid.innerHTML = filtered.map(task => {
@@ -1328,13 +1477,17 @@ function renderTasks() {
         if (task.link) {
 
             action = `
+
                 <a
                     href="${task.link}"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="file-link">
+
                     Buka Proyek ↗
+
                 </a>
+
             `;
 
         } else if (availableFiles.has(task.file)) {
@@ -1342,24 +1495,32 @@ function renderTasks() {
             if (task.format === "DOCX") {
 
                 action = `
+
                     <a
                         href="${task.file}"
                         class="file-link"
                         download>
+
                         Unduh Dokumen ↓
+
                     </a>
+
                 `;
 
             } else {
 
                 action = `
+
                     <a
                         href="${task.file}"
                         class="file-link"
                         target="_blank"
                         rel="noopener noreferrer">
+
                         Lihat File ↗
+
                     </a>
+
                 `;
 
             }
@@ -1367,11 +1528,15 @@ function renderTasks() {
         } else {
 
             action = `
+
                 <span class="unavailable">
+
                     ${checkingFiles
                         ? "Memeriksa file..."
                         : "File belum tersedia"}
+
                 </span>
+
             `;
 
         }
@@ -1383,31 +1548,43 @@ function renderTasks() {
                 <div class="card-top">
 
                     <div class="file-icon">
+
                         ${task.category === "Proyek"
                             ? "🌐"
                             : "📄"}
+
                     </div>
 
                     <span class="category">
+
                         ${task.category}
+
                     </span>
 
                 </div>
 
                 <div class="course">
+
                     ${task.course}
+
                 </div>
 
                 <div class="task-number">
+
                     ${task.number}
+
                 </div>
 
                 <h3>
+
                     ${task.title}
+
                 </h3>
 
                 <p class="task-description">
+
                     ${task.description}
+
                 </p>
 
                 ${task.date
@@ -1419,7 +1596,9 @@ function renderTasks() {
                 <div class="card-footer">
 
                     <span class="file-type">
+
                         ${task.format}
+
                     </span>
 
                     ${action}
@@ -1482,7 +1661,7 @@ courseFilter.addEventListener(
 );
 
 
-// PEMERIKSAAN FILE
+// MEMERIKSA FILE TUGAS
 
 async function checkFiles() {
 
@@ -1527,7 +1706,7 @@ async function checkFiles() {
 }
 
 
-// MENU MOBILE
+// MENU HP
 
 const menuToggle =
     document.getElementById("menuToggle");
@@ -1575,4 +1754,5 @@ checkFiles();
 </script>
 
 </body>
+
 </html>
