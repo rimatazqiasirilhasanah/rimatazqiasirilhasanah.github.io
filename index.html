@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rima Tazqia Siril Hasanah | Academic Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Lora:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root {
+            --dark: #200017;
+            --plum: #561D47;
+            --mauve: #AD6B98;
+            --pink: #EAA8BA;
+            --cream: #FAF2EB;
+        }
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            color: var(--dark);
+            font-family: 'Lora', Georgia, serif;
+            line-height: 1.8;
+
+            background-color: var(--cream);
+
+            background-image:
+                linear-gradient(#AD6B9815 1px, transparent 1px),
+                linear-gradient(90deg, #AD6B9815 1px, transparent 1px);
+
+            background-size: 36px 36px;
+        }
+
+        /* GARIS GRADASI */
+
+        .gradient-line {
+            height: 8px;
+
+            background: linear-gradient(
+                to right,
+                #200017,
+                #561D47,
+                #AD6B98,
+                #EAA8BA,
+                #FAF2EB
+            );
+        }
+
+        /* NAVIGASI */
+
+        nav {
+            background: var(--cream);
+            border-bottom: 2px solid var(--plum);
+            padding: 20px 5%;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-family: 'UnifrakturCook', Georgia, serif;
+            font-size: 34px;
+            color: var(--plum);
+        }
+
+        .menu {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .menu a {
+            font-family: 'DM Mono', monospace;
+            font-size: 13px;
+            text-decoration: none;
+            text-transform: uppercase;
+            color: var(--dark);
+        }
+
+        .menu a:hover {
+            color: var(--mauve);
+        }
+
+        /* HALAMAN UTAMA */
+
+        header {
+            max-width: 1200px;
+            margin: auto;
+            padding: 90px 5%;
+
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .university {
+            display: inline-block;
+
+            background: var(--pink);
+            border: 1px solid var(--plum);
+
+            color: var(--plum);
+            padding: 7px 12px;
+
+            font-family: 'DM Mono', monospace;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        header h1 {
+            font-family: 'UnifrakturCook', Georgia, serif;
+            font-size: clamp(45px, 7vw, 82px);
+            color: var(--dark);
+            line-height: 1.1;
+            margin: 25px 0;
+        }
+
+        .subtitle {
+            font-family: 'DM Mono', monospace;
+            color: var(--plum);
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .intro {
+            max-width: 570px;
+            font-size: 16px;
+        }
+
+        /* TOMBOL */
+
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 20px;
+
+            background: var(--plum);
+            border: 1px solid var(--plum);
+            color: white;
+
+            text-decoration: none;
+            text-transform: uppercase;
+            font-family: 'DM Mono', monospace;
+            font-size: 13px;
+
+            box-shadow: 4px 4px 0 var(--mauve);
+            transition: 0.2s;
+        }
+
+        .button:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 6px 6px 0 var(--mauve);
+        }
+
+        .button-outline {
+            background: var(--cream);
+            color: var(--plum);
+        }
+
+        /* PANEL IDENTITAS */
+
+        .identity {
+            min-height: 300px;
+
+            background: linear-gradient(
+                135deg,
+                #200017,
+                #561D47,
+                #AD6B98,
+                #EAA8BA,
+                #FAF2EB
+            );
+
+            padding: 30px;
+            border: 2px solid var(--plum);
+            box-shadow: 8px 8px 0 var(--plum);
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .identity-content {
+            width: 100%;
+            background: #FAF2EB;
+            padding: 25px;
+            border: 1px solid var(--plum);
+            text-align: center;
+        }
+
+        .identity-content h2 {
+            font-family: 'UnifrakturCook', Georgia, serif;
+            font-size: 39px;
+            color: var(--plum);
+            margin: 0;
+        }
+
+        .identity-content p {
+            font-family: 'DM Mono', monospace;
+            font-size: 12px;
+            margin: 8px 0;
+            text-transform: uppercase;
+        }
+
+        .identity-content hr {
+            border: none;
+            border-top: 1px solid var(--mauve);
+            margin: 18px 0;
+        }
+
+        /* BAGIAN UTAMA */
+
+        main {
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 5% 50px;
+        }
+
+        section {
+            margin-bottom: 45px;
+            scroll-margin-top: 25px;
+        }
+
+        .section-title {
+            font-family: 'UnifrakturCook', Georgia, serif;
+            font-size: clamp(36px, 5vw, 48px);
+            margin: 0 0 20px;
+            color: var(--plum);
+            line-height: 1.3;
+        }
+
+        /* TENTANG SAYA */
+
+        .profile {
+            background: #FFFDFC;
+            border: 2px solid var(--plum);
+            border-top: 7px solid var(--mauve);
+
+            padding: 35px;
+            box-shadow: 7px 7px 0 var(--pink);
+        }
+
+        .profile p {
+            margin-bottom: 0;
+            font-size: 16px;
+        }
+
+        /* TUGAS KULIAH */
+
+        .course-label {
+            display: inline-block;
+            background: var(--plum);
+            color: white;
+
+            padding: 7px 12px;
+            font-family: 'DM Mono', monospace;
+            font-size: 12px;
+            text-transform: uppercase;
+            margin-bottom: 22px;
+        }
+
+        .task-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(auto-fit, minmax(240px, 1fr));
+
+            gap: 25px;
+        }
+
+        .card {
+            background: #FFFDFC;
+            padding: 25px;
+            border: 1.5px solid var(--plum);
+
+            border-top: 5px solid var(--mauve);
+            box-shadow: 5px 5px 0 var(--pink);
+
+            transition: 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 5px 10px 0 var(--pink);
+        }
+
+        .card small {
+            font-family: 'DM Mono', monospace;
+            color: #805075;
+            font-size: 12px;
+            text-transform: uppercase;
+        }
+
+        .card h3 {
+            font-family: 'Lora', Georgia, serif;
+            color: var(--plum);
+            font-weight: 700;
+            font-size: 21px;
+            line-height: 1.4;
+            margin: 14px 0;
+        }
+
+        .card p {
+            font-size: 14px;
+        }
+
+        .task-link {
+            display: inline-block;
+            background: var(--plum);
+            color: white;
+            border: 1px solid var(--plum);
+            padding: 9px 15px;
+            text-decoration: none;
+
+            font-family: 'DM Mono', monospace;
+            font-size: 12px;
+            text-transform: uppercase;
+        }
+
+        .task-link:hover {
+            background: var(--dark);
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: var(--dark);
+            color: var(--cream);
+            text-align: center;
+            border-top: 5px solid var(--mauve);
+            padding: 35px 20px;
+        }
+
+        footer .footer-name {
+            font-family: 'UnifrakturCook', Georgia, serif;
+            font-size: 34px;
+            margin: 0;
+        }
+
+        footer p {
+            font-size: 13px;
+            margin: 8px 0;
+        }
+
+        /* TAMPILAN HP */
+
+        @media (max-width: 750px) {
+
+            nav {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .menu {
+                justify-content: center;
+                gap: 14px;
+            }
+
+            .menu a {
+                font-size: 12px;
+            }
+
+            header {
+                grid-template-columns: 1fr;
+                gap: 30px;
+                padding: 55px 6%;
+            }
+
+            header h1 {
+                font-size: 48px;
+            }
+
+            .identity {
+                min-height: 220px;
+                padding: 20px;
+            }
+
+            main {
+                padding: 0 6% 35px;
+            }
+
+            .profile {
+                padding: 25px;
+            }
+
+            .task-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .buttons {
+                gap: 10px;
+            }
+
+            .button {
+                font-size: 12px;
+                padding: 12px 14px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="gradient-line"></div>
+
+    <!-- NAVIGASI -->
+
+    <nav>
+
+        <div class="logo">Rima's Portfolio</div>
+
+        <div class="menu">
+
+            <a href="#beranda">Beranda</a>
+            <a href="#tentang">Tentang Saya</a>
+            <a href="#tugas">Tugas Kuliah</a>
+
+        </div>
+
+    </nav>
+
+    <!-- HALAMAN UTAMA -->
+
+    <header id="beranda">
+
+        <div class="hero-content">
+
+            <span class="university">
+                UNIVERSITAS PENDIDIKAN INDONESIA
+            </span>
+
+            <h1>
+                Rima Tazqia<br>
+                Siril Hasanah
+            </h1>
+
+            <p class="subtitle">
+                Mahasiswa Fisika / FIS-1B
+            </p>
+
+            <p class="intro">
+                Selamat datang di portofolio akademik saya.
+                Website ini menjadi ruang untuk
+                mendokumentasikan perjalanan belajar,
+                tugas perkuliahan, dan karya akademik saya.
+            </p>
+
+            <div class="buttons">
+
+                <a class="button" href="#tugas">
+                    Kumpulan Tugas
+                </a>
+
+                <a class="button button-outline" href="#tentang">
+                    Tentang Saya
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="identity">
+
+            <div class="identity-content">
+
+                <h2>Academic Portfolio</h2>
+
+                <hr>
+
+                <p>Rima Tazqia Siril Hasanah</p>
+
+                <p>Physics — FIS-1B</p>
+
+                <p>Universitas Pendidikan Indonesia</p>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- TENTANG SAYA -->
+
+        <section id="tentang" class="profile">
+
+            <h2 class="section-title">Tentang Saya</h2>
+
+            <p>
+                Halo! Saya Rima Tazqia Siril Hasanah,
+                mahasiswa Program Studi Fisika di
+                Universitas Pendidikan Indonesia.
+                Portofolio ini saya buat untuk
+                mendokumentasikan berbagai tugas,
+                laporan, proyek, serta pengalaman
+                pembelajaran selama menjalani
+                perkuliahan.
+            </p>
+
+        </section>
+
+        <!-- KUMPULAN TUGAS -->
+
+        <section id="tugas">
+
+            <h2 class="section-title">Kumpulan Tugas</h2>
+
+            <div class="course-label">
+                Algoritma dan Pemrograman
+            </div>
+
+            <div class="task-grid">
+
+                <article class="card">
+
+                    <small>Tugas 01</small>
+
+                    <h3>Flowchart</h3>
+
+                    <p>
+                        Pembuatan diagram alir untuk
+                        menghitung kecepatan akhir benda
+                        pada gerak lurus berubah beraturan.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <small>Tugas 02</small>
+
+                    <h3>Runtunan (Sequence)</h3>
+
+                    <p>
+                        Pembelajaran algoritma runtunan
+                        dan penerapannya menggunakan
+                        bahasa pemrograman Python.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <small>Tugas 03</small>
+
+                    <h3>Pengulangan (Looping)</h3>
+
+                    <p>
+                        Penerapan konsep perulangan
+                        dan pengolahan data menggunakan
+                        bahasa pemrograman Python.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <small>Tugas 04</small>
+
+                    <h3>Laporan Kunjungan Pameran</h3>
+
+                    <p>
+                        Dokumentasi kunjungan Sustainable
+                        Development Expo and Seminar
+                        UPI 2026.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p class="footer-name">Rima.</p>
+
+        <p>
+            Rima Tazqia Siril Hasanah
+        </p>
+
+        <p>
+            Fisika — Universitas Pendidikan Indonesia
+        </p>
+
+        <p>
+            &copy; 2026 Academic Portfolio
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
