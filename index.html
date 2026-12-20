@@ -128,7 +128,7 @@ nav a:hover {
     cursor: pointer;
 }
 
-/* HALAMAN BERANDA */
+/* BERANDA */
 
 .hero {
     padding: 70px 5%;
@@ -189,7 +189,6 @@ h1 {
 }
 
 .identity {
-    font-family: var(--font-text);
     font-style: italic;
     font-size: 19px;
     font-weight: 600;
@@ -199,7 +198,6 @@ h1 {
 }
 
 .nim {
-    font-family: var(--font-text);
     font-style: italic;
     font-size: 17px;
     font-weight: 500;
@@ -226,8 +224,6 @@ h1 {
     justify-content: center;
     align-items: center;
     padding: 12px 20px;
-    font-family: var(--font-text);
-    font-style: italic;
     font-size: 15px;
     font-weight: 600;
     border: 1.5px solid var(--denim);
@@ -290,8 +286,6 @@ h1 {
 }
 
 .physics-card p {
-    font-family: var(--font-text);
-    font-style: italic;
     font-size: 17px;
 }
 
@@ -358,8 +352,6 @@ h1 {
 }
 
 .section-label {
-    font-family: var(--font-text);
-    font-style: italic;
     font-size: 13px;
     font-weight: 600;
     letter-spacing: 1px;
@@ -427,10 +419,6 @@ h1 {
     padding: 15px;
 }
 
-.about-content .description + .description {
-    margin-top: 17px;
-}
-
 .profile-data {
     margin-top: 22px;
     padding-top: 18px;
@@ -442,8 +430,6 @@ h1 {
     grid-template-columns: 120px 1fr;
     gap: 12px;
     padding: 9px 0;
-    font-family: var(--font-text);
-    font-style: italic;
     font-size: 15px;
     border-bottom: 1px solid var(--wash);
 }
@@ -490,8 +476,6 @@ h1 {
     background: white;
     color: var(--gunmetal);
     border: 1.5px solid var(--denim);
-    font-family: var(--font-text);
-    font-style: italic;
     font-size: 14px;
     font-weight: 600;
     padding: 10px 13px;
@@ -542,7 +526,7 @@ h1 {
     font-size: 13px;
 }
 
-/* KARTU SETIAP TUGAS */
+/* KOTAK TUGAS */
 
 .task-grid {
     display: grid;
@@ -591,15 +575,11 @@ h1 {
     background: var(--wash);
     color: var(--denim);
     border: 1px solid var(--french);
-    font-family: var(--font-text);
-    font-style: italic;
     font-size: 12px;
     font-weight: 600;
 }
 
 .course {
-    font-family: var(--font-text);
-    font-style: italic;
     color: var(--denim);
     font-size: 13px;
     font-weight: 600;
@@ -607,8 +587,6 @@ h1 {
 }
 
 .task-number {
-    font-family: var(--font-text);
-    font-style: italic;
     font-size: 13px;
     margin-bottom: 8px;
 }
@@ -631,8 +609,6 @@ h1 {
 }
 
 .date {
-    font-family: var(--font-text);
-    font-style: italic;
     font-size: 12px;
     color: var(--denim);
     margin-bottom: 15px;
@@ -650,7 +626,6 @@ h1 {
 }
 
 .file-type {
-    font-family: var(--font-text);
     font-size: 12px;
 }
 
@@ -703,13 +678,11 @@ footer {
 }
 
 footer p {
-    font-family: var(--font-text);
-    font-style: italic;
     font-size: 13px;
     line-height: 2;
 }
 
-/* RESPONSIF UNTUK HP */
+/* TAMPILAN HP */
 
 @media (max-width: 750px) {
 
@@ -826,8 +799,6 @@ footer p {
 
 <script>
 
-// CADANGAN FOTO PROFIL
-
 function loadPhotoFallback(img) {
 
     if (!img.dataset.retried) {
@@ -843,8 +814,6 @@ function loadPhotoFallback(img) {
     }
 
 }
-
-// CADANGAN LOGO UPI
 
 function loadLogoFallback(img) {
 
@@ -889,11 +858,8 @@ function loadLogoFallback(img) {
             <div class="monogram">R.</div>
 
             <div class="brand-text">
-
                 <strong>Rima</strong>
-
                 <small>Portofolio Akademik</small>
-
             </div>
 
         </a>
@@ -908,13 +874,9 @@ function loadLogoFallback(img) {
 
         <nav id="navigation">
 
-            <a href="#beranda">
-                Beranda
-            </a>
+            <a href="#beranda">Beranda</a>
 
-            <a href="#tentang">
-                Tentang Saya
-            </a>
+            <a href="#tentang">Tentang Saya</a>
 
             <a href="#tugas"
                 onclick="chooseFilter('Semua')">
@@ -968,16 +930,12 @@ function loadLogoFallback(img) {
 
             <p class="description">
 
-                Portofolio akademik ini berisi kumpulan
+                Portofolio akademik yang berisi kumpulan
                 tugas, catatan pembelajaran, laporan,
-                dan proyek yang saya kerjakan selama
-                menempuh perkuliahan di Program Studi
-                Fisika Universitas Pendidikan Indonesia.
-                Melalui website ini, saya mendokumentasikan
-                materi yang telah dipelajari serta hasil
-                penerapannya dalam berbagai tugas
-                perkuliahan, khususnya pada mata kuliah
-                Algoritma dan Pemrograman.
+                dan proyek selama perkuliahan. Website
+                ini saya gunakan untuk mendokumentasikan
+                hasil pembelajaran dan perkembangan
+                akademik saya.
 
             </p>
 
@@ -1065,83 +1023,44 @@ function loadLogoFallback(img) {
                     Saya Rima Tazqia Siril Hasanah,
                     mahasiswa Program Studi Fisika
                     Universitas Pendidikan Indonesia,
-                    kelas FIS-1B. Selama perkuliahan,
-                    saya mempelajari berbagai konsep
-                    dasar fisika, baik secara teori
-                    maupun melalui penerapannya dalam
-                    penyelesaian suatu persoalan.
-
-                </p>
-
-                <p class="description">
-
-                    Selain mempelajari fisika, saya juga
+                    kelas FIS-1B. Selain mempelajari
+                    konsep dasar fisika, saya juga
                     mempelajari algoritma dan pemrograman
-                    menggunakan Python. Melalui mata kuliah
-                    tersebut, saya mulai memahami cara
-                    menyusun langkah penyelesaian masalah,
-                    membuat flowchart, menggunakan struktur
-                    dasar pemrograman, serta mengolah dan
-                    menganalisis data. Materi ini membantu
-                    saya memahami bagaimana pemrograman
-                    dapat digunakan dalam pembelajaran
-                    fisika, terutama untuk melakukan
-                    perhitungan dan menyajikan data.
-
-                </p>
-
-                <p class="description">
-
-                    Website ini saya gunakan sebagai tempat
-                    untuk menyimpan hasil tugas dan catatan
-                    selama perkuliahan agar lebih terorganisir
-                    serta mudah diakses kembali ketika
-                    diperlukan.
+                    Python untuk menyelesaikan persoalan
+                    fisika serta mengolah data. Portofolio
+                    ini menjadi tempat untuk menyimpan
+                    dan mempelajari kembali hasil tugas
+                    selama perkuliahan.
 
                 </p>
 
                 <div class="profile-data">
 
                     <div>
-
                         <strong>Nama</strong>
-
                         <span>Rima Tazqia Siril Hasanah</span>
-
                     </div>
 
                     <div>
-
                         <strong>NIM</strong>
-
                         <span>2603202</span>
-
                     </div>
 
                     <div>
-
                         <strong>Program Studi</strong>
-
                         <span>Fisika</span>
-
                     </div>
 
                     <div>
-
                         <strong>Kelas</strong>
-
                         <span>FIS-1B</span>
-
                     </div>
 
                     <div>
-
                         <strong>Universitas</strong>
-
                         <span>
                             Universitas Pendidikan Indonesia
                         </span>
-
                     </div>
 
                 </div>
@@ -1174,14 +1093,10 @@ function loadLogoFallback(img) {
 
         <p class="description">
 
-            Bagian ini memuat hasil tugas, catatan
-            pembelajaran, laporan kegiatan, dan proyek
-            yang telah saya kerjakan selama perkuliahan.
-            Setiap tugas disusun berdasarkan jenis,
-            pertemuan, dan mata kuliah agar lebih mudah
-            ditemukan. Dokumen yang tersedia dapat dibuka
-            atau diunduh untuk melihat kembali materi
-            serta hasil pengerjaan tugas.
+            Kumpulan tugas, catatan pembelajaran,
+            laporan kegiatan, dan proyek perkuliahan
+            yang disusun berdasarkan pertemuan dan
+            mata kuliah agar mudah dipelajari kembali.
 
         </p>
 
@@ -1279,18 +1194,15 @@ function loadLogoFallback(img) {
     </div>
 
     <p>NIM 2603202 · FIS-1B</p>
-
     <p>Program Studi Fisika</p>
-
     <p>Universitas Pendidikan Indonesia</p>
-
     <p>© 2026 Rima Tazqia Siril Hasanah</p>
 
 </footer>
 
 <script>
 
-// DATA DAN DESKRIPSI TUGAS
+// DATA TUGAS
 
 const tasks = [
 
@@ -1306,7 +1218,7 @@ const tasks = [
 
         course: "Algoritma dan Pemrograman",
 
-        description: "Pada tugas pertemuan ketiga, saya mempelajari cara menyusun algoritma dalam bentuk flowchart untuk menyelesaikan persoalan fisika, yaitu menentukan kecepatan akhir benda pada gerak lurus berubah beraturan (GLBB). Flowchart menggambarkan urutan proses mulai dari memasukkan nilai kecepatan awal, percepatan, dan waktu, melakukan perhitungan berdasarkan persamaan GLBB, hingga menampilkan hasil kecepatan akhir. Melalui tugas ini, saya belajar menyusun langkah penyelesaian masalah secara sistematis sebelum menerapkannya ke dalam bahasa pemrograman.",
+        description: "Pembuatan flowchart untuk menentukan kecepatan akhir benda pada gerak lurus berubah beraturan (GLBB). Tugas ini menggambarkan tahapan penyelesaian masalah secara sistematis, mulai dari memasukkan kecepatan awal, percepatan, dan waktu hingga memperoleh hasil perhitungan.",
 
         file: "flowchart.pdf",
 
@@ -1326,7 +1238,7 @@ const tasks = [
 
         course: "Algoritma dan Pemrograman",
 
-        description: "Pada pertemuan kelima, saya mempelajari struktur runtunan atau sequence dalam bahasa pemrograman Python. Struktur ini merupakan dasar algoritma yang menjalankan instruksi secara berurutan dari awal hingga akhir. Materi pembelajaran mencakup penggunaan variabel, tipe data, operasi dasar, serta perintah input dan output. Saya juga mempelajari pentingnya urutan penulisan instruksi karena kesalahan dalam menyusun perintah dapat memengaruhi hasil program atau menyebabkan error. Catatan ini digunakan untuk memahami dasar penyusunan program sebelum mempelajari struktur algoritma yang lebih kompleks.",
+        description: "Catatan pembelajaran mengenai struktur runtunan dalam Python, yang mencakup penggunaan variabel, tipe data, operasi dasar, serta perintah input dan output. Materi ini membahas bagaimana instruksi dijalankan secara berurutan untuk menghasilkan keluaran yang sesuai.",
 
         file: "runtunan.docx",
 
@@ -1346,7 +1258,7 @@ const tasks = [
 
         course: "Algoritma dan Pemrograman",
 
-        description: "Pada pertemuan keenam, saya mempelajari konsep pengulangan atau looping dalam bahasa pemrograman Python. Pengulangan digunakan untuk menjalankan suatu instruksi secara berulang tanpa harus menuliskan perintah yang sama berkali-kali. Materi yang dipelajari meliputi penggunaan for, fungsi range, pengulangan bertingkat atau nested loop, serta penggunaan perulangan untuk mengolah data dalam list. Melalui materi ini, saya memahami bagaimana struktur pengulangan dapat mempermudah penyelesaian perhitungan dan pengolahan sejumlah data secara lebih efisien.",
+        description: "Pembelajaran mengenai struktur pengulangan dalam Python melalui penggunaan for, range, nested loop, dan pengolahan data dalam list. Materi ini membantu memahami cara menjalankan instruksi secara berulang tanpa harus menuliskan perintah yang sama berkali-kali.",
 
         file: "looping.docx",
 
@@ -1366,7 +1278,7 @@ const tasks = [
 
         course: "Algoritma dan Pemrograman",
 
-        description: "Laporan ini merupakan hasil kunjungan pada kegiatan Sustainable Development Expo and Seminar UPI 2026. Pembahasan dalam laporan berfokus pada hasil pengamatan terhadap inovasi teknologi yang dipamerkan serta hubungannya dengan materi Algoritma dan Pemrograman. Melalui kegiatan tersebut, saya mempelajari bahwa konsep algoritma tidak hanya digunakan dalam penyusunan program di komputer, tetapi juga memiliki peran dalam pengembangan teknologi untuk menyelesaikan berbagai persoalan. Laporan ini menjadi bagian dari refleksi pembelajaran mengenai penerapan ilmu komputasi dan teknologi dalam kehidupan sehari-hari.",
+        description: "Laporan hasil kunjungan ke Sustainable Development Expo and Seminar UPI 2026. Pembahasan berfokus pada inovasi teknologi yang dipamerkan serta kaitannya dengan penerapan algoritma dan pemrograman dalam pengembangan teknologi dan penyelesaian permasalahan sehari-hari.",
 
         file: "laporan-pameran.pdf",
 
@@ -1386,7 +1298,7 @@ const tasks = [
 
         course: "Algoritma dan Pemrograman",
 
-        description: "Earthquake Data Analyzer merupakan proyek akhir mata kuliah Algoritma dan Pemrograman yang saya kerjakan bersama kelompok. Proyek ini dikembangkan untuk mengolah dan menganalisis data gempa bumi di wilayah Bandung Raya berdasarkan data dari BMKG. Aplikasi ini menyajikan informasi mengenai karakteristik gempa melalui analisis statistik, visualisasi grafik, serta peta persebaran kejadian gempa. Selain itu, proyek ini menerapkan algoritma Decision Tree Classifier sebagai salah satu metode pembelajaran mesin untuk melakukan klasifikasi data gempa. Melalui pengerjaan proyek ini, saya mempelajari penerapan Python, pengolahan data, visualisasi, dan algoritma pembelajaran mesin dalam bidang fisika, khususnya yang berkaitan dengan kebumian.",
+        description: "Proyek akhir kelompok yang dikembangkan untuk menganalisis data gempa bumi di wilayah Bandung Raya berdasarkan data BMKG. Aplikasi ini menyajikan analisis statistik, visualisasi grafik, peta persebaran gempa, serta klasifikasi data menggunakan algoritma Decision Tree sebagai penerapan pembelajaran mesin dalam bidang kebumian.",
 
         link: "https://rimatazqiasirilhasanah-lgtm.github.io/earthquake-data-analyzer/",
 
@@ -1456,14 +1368,10 @@ function renderTasks() {
     if (filtered.length === 0) {
 
         taskGrid.innerHTML = `
-
             <div class="empty">
-
                 Tidak ada tugas yang sesuai
                 dengan pencarian.
-
             </div>
-
         `;
 
         return;
@@ -1477,17 +1385,13 @@ function renderTasks() {
         if (task.link) {
 
             action = `
-
                 <a
                     href="${task.link}"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="file-link">
-
                     Buka Proyek ↗
-
                 </a>
-
             `;
 
         } else if (availableFiles.has(task.file)) {
@@ -1495,32 +1399,24 @@ function renderTasks() {
             if (task.format === "DOCX") {
 
                 action = `
-
                     <a
                         href="${task.file}"
                         class="file-link"
                         download>
-
                         Unduh Dokumen ↓
-
                     </a>
-
                 `;
 
             } else {
 
                 action = `
-
                     <a
                         href="${task.file}"
                         class="file-link"
                         target="_blank"
                         rel="noopener noreferrer">
-
                         Lihat File ↗
-
                     </a>
-
                 `;
 
             }
@@ -1528,15 +1424,11 @@ function renderTasks() {
         } else {
 
             action = `
-
                 <span class="unavailable">
-
                     ${checkingFiles
                         ? "Memeriksa file..."
                         : "File belum tersedia"}
-
                 </span>
-
             `;
 
         }
@@ -1548,43 +1440,31 @@ function renderTasks() {
                 <div class="card-top">
 
                     <div class="file-icon">
-
                         ${task.category === "Proyek"
                             ? "🌐"
                             : "📄"}
-
                     </div>
 
                     <span class="category">
-
                         ${task.category}
-
                     </span>
 
                 </div>
 
                 <div class="course">
-
                     ${task.course}
-
                 </div>
 
                 <div class="task-number">
-
                     ${task.number}
-
                 </div>
 
                 <h3>
-
                     ${task.title}
-
                 </h3>
 
                 <p class="task-description">
-
                     ${task.description}
-
                 </p>
 
                 ${task.date
@@ -1596,9 +1476,7 @@ function renderTasks() {
                 <div class="card-footer">
 
                     <span class="file-type">
-
                         ${task.format}
-
                     </span>
 
                     ${action}
@@ -1661,7 +1539,7 @@ courseFilter.addEventListener(
 );
 
 
-// MEMERIKSA FILE TUGAS
+// MEMERIKSA FILE
 
 async function checkFiles() {
 
@@ -1754,5 +1632,4 @@ checkFiles();
 </script>
 
 </body>
-
 </html>
