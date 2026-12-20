@@ -9,19 +9,28 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Kalam:wght@400;700&family=Lora:wght@400;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Lobster&family=Lora:wght@400;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 <style>
 
 :root {
-    --dark: #200017;
-    --plum: #561D47;
-    --mauve: #AD6B98;
-    --pink: #EAA8BA;
-    --cream: #FAF2EB;
-    --white: #FFFDFC;
-    --handwriting: 'Viner Hand ITC', 'Kalam', cursive;
-    --gradient: linear-gradient(135deg,#200017,#561D47,#AD6B98,#EAA8BA,#FAF2EB);
+    --dark: #2E323C;
+    --slate: #2B4251;
+    --currant: #45415E;
+    --rain: #5B7D87;
+    --dew: #91B3BC;
+    --background: #F1F5F5;
+    --white: #FFFFFF;
+    --handwriting: 'Lobster', Georgia, serif;
+    --gradient: linear-gradient(
+        135deg,
+        #2E323C,
+        #2B4251,
+        #45415E,
+        #5B7D87,
+        #91B3BC
+    );
 }
 
 * {
@@ -38,10 +47,12 @@ body {
     color: var(--dark);
     font-family: 'Lora', Georgia, serif;
     line-height: 1.8;
-    background-color: var(--cream);
+    background-color: var(--background);
+
     background-image:
-        linear-gradient(#AD6B9815 1px, transparent 1px),
-        linear-gradient(90deg,#AD6B9815 1px,transparent 1px);
+        linear-gradient(#91B3BC20 1px, transparent 1px),
+        linear-gradient(90deg,#91B3BC20 1px,transparent 1px);
+
     background-size: 36px 36px;
 }
 
@@ -65,8 +76,9 @@ nav {
     align-items: center;
     flex-wrap: wrap;
     gap: 15px;
-    background: var(--cream);
-    border-bottom: 2px solid var(--plum);
+
+    background: var(--background);
+    border-bottom: 2px solid var(--slate);
     padding: 15px 5%;
 }
 
@@ -74,12 +86,12 @@ nav {
     display: flex;
     align-items: center;
     gap: 12px;
-    color: var(--plum);
+    color: var(--slate);
     text-decoration: none;
 }
 
 .logo {
-    background: var(--plum);
+    background: var(--gradient);
     color: white;
     font-family: 'UnifrakturCook', Georgia, serif;
     width: 55px;
@@ -114,19 +126,19 @@ nav {
     font-size: 13px;
     text-decoration: none;
     text-transform: uppercase;
-    color: var(--plum);
+    color: var(--slate);
 }
 
 .menu a:hover {
-    color: #805075;
+    color: var(--currant);
 }
 
 .hamburger {
     display: none;
     background: transparent;
-    color: var(--plum);
+    color: var(--slate);
     font-size: 27px;
-    border: 1px solid var(--plum);
+    border: 1px solid var(--slate);
     cursor: pointer;
     padding: 3px 12px;
 }
@@ -141,36 +153,31 @@ header {
     grid-template-columns: 1.3fr 1fr;
     align-items: center;
     gap: 40px;
+    scroll-margin-top: 95px;
 }
 
 .university {
     display: inline-block;
-    background: var(--pink);
-    border: 1px solid var(--plum);
+    background: var(--dew);
+    border: 1px solid var(--slate);
     padding: 8px 12px;
-    color: var(--plum);
+    color: var(--dark);
     font-family: 'DM Mono', monospace;
     font-size: 12px;
     letter-spacing: 1px;
 }
 
-.greeting {
-    font-family: var(--handwriting);
-    font-size: 24px;
-    color: var(--plum);
-    margin-bottom: 0;
-}
-
 header h1 {
     font-family: 'UnifrakturCook', Georgia, serif;
     font-size: clamp(45px,7vw,80px);
-    margin: 10px 0 22px;
+    margin: 25px 0 22px;
     line-height: 1.13;
+    color: var(--slate);
 }
 
 .subtitle, .nim {
     font-family: 'DM Mono', monospace;
-    color: var(--plum);
+    color: var(--currant);
     font-size: 15px;
     margin: 7px 0;
 }
@@ -178,6 +185,7 @@ header h1 {
 .intro {
     font-family: var(--handwriting);
     font-size: 20px;
+    font-weight: 400;
     line-height: 1.8;
 }
 
@@ -190,8 +198,8 @@ header h1 {
 
 .button {
     display: inline-block;
-    background: var(--plum);
-    border: 1px solid var(--plum);
+    background: var(--slate);
+    border: 1px solid var(--slate);
     color: white;
     padding: 12px 18px;
     text-decoration: none;
@@ -199,7 +207,7 @@ header h1 {
     font-family: 'DM Mono', monospace;
     font-size: 12px;
     cursor: pointer;
-    box-shadow: 4px 4px 0 var(--mauve);
+    box-shadow: 4px 4px 0 var(--rain);
     transition: 0.2s;
 }
 
@@ -208,11 +216,11 @@ header h1 {
 }
 
 .button-outline {
-    background: var(--cream);
-    color: var(--plum);
+    background: var(--background);
+    color: var(--slate);
 }
 
-/* ILUSTRASI ATOM */
+/* KARTU FISIKA */
 
 .physics-card {
     position: relative;
@@ -220,14 +228,10 @@ header h1 {
     min-height: 330px;
     padding: 26px;
     color: white;
-
-    background: linear-gradient(
-        135deg,#200017,#561D47,#AD6B98,#EAA8BA
-    );
-
-    border: 2px solid var(--plum);
+    background: var(--gradient);
+    border: 2px solid var(--slate);
     border-radius: 16px;
-    box-shadow: 7px 7px 0 var(--pink);
+    box-shadow: 7px 7px 0 var(--dew);
 
     display: flex;
     flex-direction: column;
@@ -238,7 +242,7 @@ header h1 {
     font-family: 'DM Mono', monospace;
     letter-spacing: 2px;
     font-size: 11px;
-    text-shadow: 0 2px 5px #200017;
+    text-shadow: 0 2px 5px #2E323C;
 }
 
 .atom {
@@ -274,7 +278,7 @@ header h1 {
     position: absolute;
     width: 22px;
     height: 22px;
-    background: var(--cream);
+    background: var(--white);
     border-radius: 50%;
     top: 50%;
     left: 50%;
@@ -304,23 +308,24 @@ header h1 {
     font-size: 49px;
     margin: 0;
     line-height: 1;
-    text-shadow: 0 2px 5px #200017;
+    text-shadow: 0 2px 5px #2E323C;
 }
 
 .physics-bottom p {
     text-align: right;
     font-family: var(--handwriting);
-    font-size: 15px;
+    font-size: 16px;
     margin: 0;
-    text-shadow: 0 2px 5px #200017;
+    background: #2E323CB0;
+    padding: 5px 10px;
 }
 
 /* RINGKASAN AKADEMIK */
 
 .stats {
     background: var(--white);
-    border-top: 1px solid var(--mauve);
-    border-bottom: 1px solid var(--mauve);
+    border-top: 1px solid var(--dew);
+    border-bottom: 1px solid var(--dew);
     margin-bottom: 45px;
 }
 
@@ -335,11 +340,11 @@ header h1 {
 .stat {
     text-align: center;
     padding: 12px 8px;
-    color: var(--plum);
+    color: var(--slate);
 }
 
 .stat + .stat {
-    border-left: 1px solid #AD6B9860;
+    border-left: 1px solid var(--dew);
 }
 
 .stat-icon {
@@ -373,7 +378,7 @@ section {
 .section-title {
     font-family: 'UnifrakturCook', Georgia, serif;
     font-size: clamp(36px,5vw,48px);
-    color: var(--plum);
+    color: var(--slate);
     line-height: 1.2;
     margin: 0 0 20px;
 }
@@ -382,9 +387,9 @@ section {
 
 .profile {
     background: var(--white);
-    border: 2px solid var(--plum);
-    border-top: 7px solid var(--mauve);
-    box-shadow: 6px 6px 0 var(--pink);
+    border: 2px solid var(--slate);
+    border-top: 7px solid var(--rain);
+    box-shadow: 6px 6px 0 var(--dew);
     padding: 30px;
     display: grid;
     grid-template-columns: 1fr 1.7fr;
@@ -395,7 +400,7 @@ section {
 .photo-frame {
     padding: 9px;
     background: var(--gradient);
-    border: 1px solid var(--plum);
+    border: 1px solid var(--slate);
 }
 
 .photo-frame img {
@@ -407,10 +412,10 @@ section {
 
 .photo-placeholder {
     min-height: 210px;
-    background: var(--cream);
+    background: var(--background);
     display: grid;
     place-items: center;
-    color: var(--plum);
+    color: var(--slate);
     font-family: 'UnifrakturCook', Georgia, serif;
     font-size: 75px;
 }
@@ -420,6 +425,7 @@ section {
     font-size: 20px;
     margin: 0;
     line-height: 1.8;
+    font-weight: 400;
 }
 
 /* KUMPULAN TUGAS */
@@ -446,24 +452,24 @@ section {
 
 .filter-button {
     padding: 9px 14px;
-    border: 1px solid var(--mauve);
+    border: 1px solid var(--rain);
     background: var(--white);
-    color: var(--plum);
+    color: var(--slate);
     cursor: pointer;
     font-family: 'DM Mono', monospace;
     font-size: 12px;
 }
 
 .filter-button.active {
-    background: var(--plum);
+    background: var(--slate);
     color: white;
-    border-color: var(--plum);
+    border-color: var(--slate);
 }
 
 .search {
     width: 100%;
     background: var(--white);
-    border: 1px solid var(--mauve);
+    border: 1px solid var(--rain);
     padding: 13px 15px;
     color: var(--dark);
     font-size: 15px;
@@ -481,16 +487,16 @@ section {
 #result-count {
     font-family: 'DM Mono', monospace;
     font-size: 12px;
-    color: var(--plum);
+    color: var(--slate);
 }
 
 select {
     padding: 9px;
     background: var(--white);
-    border: 1px solid var(--mauve);
+    border: 1px solid var(--rain);
     font-family: 'DM Mono', monospace;
     font-size: 12px;
-    color: var(--plum);
+    color: var(--slate);
     max-width: 100%;
 }
 
@@ -503,9 +509,9 @@ select {
 
 .card {
     background: var(--white);
-    border: 1.5px solid var(--plum);
-    border-top: 5px solid var(--mauve);
-    box-shadow: 5px 5px 0 var(--pink);
+    border: 1.5px solid var(--slate);
+    border-top: 5px solid var(--rain);
+    box-shadow: 5px 5px 0 var(--dew);
     padding: 24px;
     display: flex;
     flex-direction: column;
@@ -524,8 +530,8 @@ select {
 }
 
 .file-icon {
-    background: #F8DFE9;
-    color: var(--plum);
+    background: #DCE9EC;
+    color: var(--slate);
     width: 45px;
     height: 45px;
     display: grid;
@@ -535,17 +541,17 @@ select {
 }
 
 .category {
-    background: #F3E4F5;
+    background: #DFE8EA;
     padding: 5px 9px;
-    color: var(--plum);
+    color: var(--currant);
     font-family: 'DM Mono', monospace;
     font-size: 10px;
 }
 
-/* INFORMASI PERTEMUAN DAN TANGGAL */
+/* INFORMASI TUGAS */
 
 .task-number {
-    color: var(--plum);
+    color: var(--slate);
     font-family: 'DM Mono', monospace;
     font-size: 11px;
     font-weight: 500;
@@ -554,24 +560,25 @@ select {
 }
 
 .course {
-    color: #805075;
+    color: var(--currant);
     font-family: 'DM Mono', monospace;
     font-size: 11px;
 }
 
 .task-date {
-    background: #F3E4F5;
-    border-left: 3px solid var(--mauve);
+    background: #E5EEF0;
+    border-left: 3px solid var(--rain);
     padding: 8px 10px;
     margin: 8px 0 10px;
     font-family: 'DM Mono', monospace;
     font-size: 11px;
-    color: var(--plum);
+    color: var(--slate);
 }
 
 .card h3 {
     font-family: 'Lora', Georgia, serif;
-    color: var(--plum);
+    color: var(--slate);
+    font-weight: 700;
     font-size: 21px;
     line-height: 1.4;
     margin: 10px 0;
@@ -580,20 +587,21 @@ select {
 .card p {
     font-family: var(--handwriting);
     font-size: 18px;
-    line-height: 1.7;
+    font-weight: 400;
+    line-height: 1.8;
     flex-grow: 1;
 }
 
 .card-status {
     font-family: 'DM Mono', monospace;
-    color: #805075;
+    color: var(--currant);
     font-size: 11px;
 }
 
 .task-link {
     display: inline-block;
     padding: 10px 15px;
-    background: var(--plum);
+    background: var(--slate);
     color: white;
     text-decoration: none;
     font-family: 'DM Mono', monospace;
@@ -602,13 +610,13 @@ select {
 }
 
 .task-link:hover {
-    background: var(--dark);
+    background: var(--currant);
 }
 
 .empty {
     padding: 30px;
     text-align: center;
-    border: 1px dashed var(--mauve);
+    border: 1px dashed var(--rain);
     background: var(--white);
 }
 
@@ -616,9 +624,9 @@ select {
 
 footer {
     background: var(--dark);
-    color: var(--cream);
+    color: var(--white);
     text-align: center;
-    border-top: 5px solid var(--mauve);
+    border-top: 5px solid var(--rain);
     padding: 30px 20px;
 }
 
@@ -710,11 +718,10 @@ footer p {
 
     </a>
 
-    <button
-        class="hamburger"
-        id="menu-button"
-        aria-label="Buka menu"
-        aria-expanded="false">
+    <button class="hamburger"
+            id="menu-button"
+            aria-label="Buka menu"
+            aria-expanded="false">
         ☰
     </button>
 
@@ -748,8 +755,6 @@ footer p {
             UNIVERSITAS PENDIDIKAN INDONESIA
         </span>
 
-        <p class="greeting">Halo, saya</p>
-
         <h1>
             Rima Tazqia<br>
             Siril Hasanah
@@ -764,10 +769,10 @@ footer p {
         </p>
 
         <p class="intro">
-            Selamat datang di portofolio akademik saya.
-            Di sini saya mendokumentasikan perjalanan belajar,
-            tugas perkuliahan, dan berbagai proyek
-            yang saya kerjakan.
+            Portofolio ini saya buat untuk
+            mengumpulkan tugas, catatan pembelajaran,
+            laporan kegiatan, dan proyek yang telah
+            saya kerjakan selama perkuliahan.
         </p>
 
         <div class="buttons">
@@ -775,7 +780,7 @@ footer p {
             <a class="button"
                href="#tugas"
                onclick="chooseFilter('Semua', true)">
-                Jelajahi Tugas Saya
+                Kumpulan Tugas
             </a>
 
             <a class="button button-outline"
@@ -818,8 +823,8 @@ footer p {
             <h2 class="physics-title">Fisika.</h2>
 
             <p>
-                Belajar, bereksperimen,<br>
-                dan berkarya.
+                From learning<br>
+                to understanding.
             </p>
 
         </div>
@@ -882,14 +887,15 @@ footer p {
             </h2>
 
             <p>
-                Saya Rima Tazqia Siril Hasanah,
-                mahasiswa Program Studi Fisika
-                Universitas Pendidikan Indonesia.
-                Saya sedang mempelajari berbagai
-                konsep fisika serta penerapan algoritma
-                dan pemrograman. Portofolio ini menjadi
-                tempat untuk menyimpan hasil pembelajaran
-                dan mencatat perkembangan akademik saya.
+                Saya mahasiswa Program Studi Fisika
+                Universitas Pendidikan Indonesia,
+                kelas FIS-1B. Selama perkuliahan,
+                saya mempelajari berbagai konsep fisika
+                serta penggunaan Python untuk
+                menyelesaikan persoalan dan mengolah data.
+                Website ini saya gunakan untuk menyimpan
+                hasil pembelajaran agar dapat saya
+                pelajari kembali.
             </p>
 
         </div>
@@ -916,8 +922,8 @@ footer p {
         </div>
 
         <p class="section-description">
-            Dokumen, laporan, catatan praktikum,
-            dan proyek perkuliahan.
+            Kumpulan tugas, catatan pembelajaran,
+            laporan, dan proyek selama perkuliahan.
         </p>
 
         <div class="filters">
@@ -937,10 +943,10 @@ footer p {
             </button>
 
             <button class="filter-button"
-                    data-filter="Catatan praktikum"
+                    data-filter="Catatan Pembelajaran"
                     aria-pressed="false"
-                    onclick="chooseFilter('Catatan praktikum')">
-                Catatan Praktikum
+                    onclick="chooseFilter('Catatan Pembelajaran')">
+                Catatan Pembelajaran
             </button>
 
             <button class="filter-button"
@@ -1015,7 +1021,7 @@ const tasks = [
         title: "Flowchart GLBB",
         category: "Tugas",
         course: "Algoritma dan Pemrograman",
-        description: "Pembuatan diagram alir untuk menghitung kecepatan akhir benda pada gerak lurus berubah beraturan.",
+        description: "Pada tugas ini, saya membuat flowchart untuk menghitung kecepatan akhir benda pada gerak lurus berubah beraturan (GLBB).",
         file: "flowchart.pdf",
         format: "PDF"
     },
@@ -1024,9 +1030,9 @@ const tasks = [
         number: "Tugas 2 · Pertemuan 5",
         date: "Kam, 24 Sep 2026 · 14:24 WIB",
         title: "Runtunan (Sequence)",
-        category: "Catatan praktikum",
+        category: "Catatan Pembelajaran",
         course: "Algoritma dan Pemrograman",
-        description: "Pembelajaran algoritma runtunan dan penerapannya menggunakan Python.",
+        description: "Catatan pembelajaran mengenai runtunan dalam Python. Saya mencoba beberapa perintah untuk memahami urutan instruksi, penggunaan variabel, tipe data, dan penanganan error.",
         file: "runtunan.docx",
         format: "DOCX"
     },
@@ -1035,9 +1041,9 @@ const tasks = [
         number: "Tugas 3 · Pertemuan 6",
         date: "Kam, 1 Okt 2026 · 13:30 WIB",
         title: "Pengulangan (Looping)",
-        category: "Catatan praktikum",
+        category: "Catatan Pembelajaran",
         course: "Algoritma dan Pemrograman",
-        description: "Penerapan konsep perulangan dan pengolahan data dalam pemrograman Python.",
+        description: "Pada pertemuan ini, saya mempelajari perulangan dalam Python melalui penggunaan for, range, nested loop, dan pengolahan data dalam list.",
         file: "looping.docx",
         format: "DOCX"
     },
@@ -1048,7 +1054,7 @@ const tasks = [
         title: "Laporan Kunjungan Pameran Teknologi UPI",
         category: "Laporan",
         course: "Algoritma dan Pemrograman",
-        description: "Dokumentasi Sustainable Development Expo and Seminar UPI 2026.",
+        description: "Laporan hasil kunjungan saya ke Sustainable Development Expo and Seminar UPI 2026, yang membahas beberapa inovasi teknologi serta kaitannya dengan materi Algoritma dan Pemrograman.",
         file: "laporan-pameran.pdf",
         format: "PDF"
     },
@@ -1059,7 +1065,7 @@ const tasks = [
         title: "Earthquake Data Analyzer",
         category: "Proyek",
         course: "Algoritma dan Pemrograman",
-        description: "Proyek kelompok berbasis web untuk analisis data gempa bumi di Bandung Raya, visualisasi data, pemetaan, serta klasifikasi menggunakan Decision Tree.",
+        description: "Proyek akhir ini saya kerjakan bersama kelompok untuk menganalisis data gempa bumi di wilayah Bandung Raya menggunakan data BMKG. Website ini menampilkan hasil analisis statistik, visualisasi data, peta persebaran gempa, serta klasifikasi menggunakan algoritma Decision Tree.",
         link: "https://rimatazqiasirilhasanah-lgtm.github.io/earthquake-data-analyzer/",
         format: "Website"
     }
@@ -1136,7 +1142,7 @@ function chooseFilter(category, reset = false) {
     renderTasks();
 }
 
-/* MENAMPILKAN SEMUA TUGAS */
+/* MENAMPILKAN TUGAS */
 
 function renderTasks() {
 
@@ -1328,7 +1334,7 @@ courseFilter.addEventListener(
     "change",renderTasks
 );
 
-/* MENU TAMPILAN HP */
+/* MENU HP */
 
 const menuButton =
     document.getElementById("menu-button");
